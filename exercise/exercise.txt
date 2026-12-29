@@ -1,0 +1,2 @@
+this is from another directory to practice staging of specific directory in the 
+main directory
